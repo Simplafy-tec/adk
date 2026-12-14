@@ -68,6 +68,7 @@
     "outputDelay": "definition",
     "pipelineId": "reference",
     "provider": "definition",
+    "quandoChamar": "definition",
     "ragBuscarFalaOriginal": "definition",
     "ragCollection": "definition",
     "ragCollections": "definition",
