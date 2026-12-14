@@ -77,6 +77,8 @@ export const AGENT_FIELD_GROUPS: Readonly<Record<string, AgentFieldGroup>> = {
   // Origem do custo (Gerenciado × BYOK) anda junto com a credencial e o modelo.
   modelSource: 'definition',
   provider: 'definition',
+  // UX V2.0 (hub-v2) — «Quando chamar este sub-agente»: texto padrão do próprio agente; o vínculo (whenToUse) tem prioridade.
+  quandoChamar: 'definition',
   // Quem executa a conversa (política, fornecedor e privacidade).
   executionPolicy: 'definition',
   executionProvider: 'definition',
